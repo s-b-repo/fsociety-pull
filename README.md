@@ -103,16 +103,20 @@ A Penetration Testing Framework, you will have every script that a hacker needs.
 
 ## Installation [Linux](https://wikipedia.org/wiki/Linux) [![alt tag](http://icons.iconarchive.com/icons/dakirby309/simply-styled/32/OS-Linux-icon.png)](https://fr.wikipedia.org/wiki/Linux)
 
-```
-sudo git https://github.com/coolst3r/fsociety-pull.git
+```bash
+git clone https://github.com/coolst3r/fsociety-pull.git
+cd fsociety-pull
+sudo bash install.sh
 ```
 
 ## Installation
 
 Download [Termux](https://play.google.com/store/apps/details?id=com.termux)
 
-```
-sudo git https://github.com/coolst3r/fsociety-pull.git
+```bash
+git clone https://github.com/coolst3r/fsociety-pull.git
+cd fsociety-pull
+bash install.sh
 ```
 
 Follow this video [Arif - Tech](https://www.youtube.com/watch?v=JwK5oOBjpgQ)
